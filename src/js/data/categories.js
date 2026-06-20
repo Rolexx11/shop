@@ -39,6 +39,17 @@ export const defaultCategories = [
     ]
   },
   {
+    id: "sportswear",
+    name: "Sportswear",
+    summary: "One sports collection for men, women, and kids — training fits and everyday activewear.",
+    accent: "#008c7a",
+    subcategories: [
+      { id: "men", name: "Men" },
+      { id: "women", name: "Women" },
+      { id: "kids", name: "Kids" }
+    ]
+  },
+  {
     id: "new-arrivals",
     name: "New Arrivals",
     summary: "Fresh drops that can be promoted as a separate section.",

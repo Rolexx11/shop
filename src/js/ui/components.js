@@ -46,6 +46,7 @@ export function renderShell(route) {
           <a href="#/shop/men" class="${active === "shop" && route.categoryId === "men" ? "active" : ""}">Men</a>
           <a href="#/shop/women" class="${active === "shop" && route.categoryId === "women" ? "active" : ""}">Women</a>
           <a href="#/shop/kids" class="${active === "shop" && route.categoryId === "kids" ? "active" : ""}">Kids</a>
+          <a href="#/shop/sportswear" class="${active === "shop" && route.categoryId === "sportswear" ? "active" : ""}">Sports</a>
           <a href="#/shop/new-arrivals" class="${active === "shop" && route.categoryId === "new-arrivals" ? "active" : ""}">New</a>
           <a href="#/cart" class="${active === "cart" ? "active" : ""}">Cart</a>
           ${adminLink}
