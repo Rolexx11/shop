@@ -1,0 +1,5 @@
+build/
+dist/
+.vercel/
+.env
+.env.local

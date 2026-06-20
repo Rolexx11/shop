@@ -1,0 +1,12 @@
+{
+  "name": "shop-collection",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "build": "node tools/build.mjs",
+    "check": "node tools/smoke-check.mjs && node tools/logic-check.mjs",
+    "assets": "python tools/generate_assets.py"
+  }
+}
